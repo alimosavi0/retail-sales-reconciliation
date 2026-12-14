@@ -1,0 +1,4 @@
+﻿Month,Source lines,Gross invoice lines,Cancellation lines,Review lines,Gross invoiced GBP,Cancellations signed GBP,Net invoiced GBP,Review signed GBP,Source signed GBP,Classification difference GBP,Invoice rollup difference GBP,Stock code rollup difference GBP
+2011-01,35147,34306,701,140,691364.5600,-131364.3000,560000.2600,0.0000,560000.2600,0.0000,0.0000,0.0000
+2011-02,27707,27105,475,127,523631.8900,-25569.2400,498062.6500,0.0000,498062.6500,0.0000,0.0000,0.0000
+2011-03,36748,35803,699,246,717639.3600,-34372.2800,683267.0800,0.0000,683267.0800,0.0000,0.0000,0.0000
